@@ -1,0 +1,21 @@
+<div class="container">
+    <h1>Leaderboard</h1>
+
+    <ul *ngIf="leaderboard" class="leaderboard">
+        <ng-container *ngFor="let item of leaderboard">
+            <li [ngClass]="item.createdAt == playerObject.createdAt ? 'current' : ''" class="flex"
+                [title]="getCategoryName(item.category)">
+                <div>{{item.name}}</div>
+                <div class="score" [ngClass]="item.difficulty" [title]="item.difficulty">{{item.score}}</div>
+            </li>
+        </ng-container>
+    </ul>
+
+    <div *ngIf="playerObject.correct != 0 && !isPlayerInLeaderboard(playerObject.createdAt)" class="loser">
+        Sorry, you did not make the leaderboard. Better luck next time.
+    </div>
+
+    <!-- <pre *ngIf="playerObject" style="text-align: left;">{{playerObject | json}}</pre> -->
+
+    <button class="button" (click)="startOver()">Start Over</button>
+</div>

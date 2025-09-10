@@ -1,0 +1,7 @@
+<div class="container">
+    <h2>{{isPass() ? 'You passed!!' : 'You failed :('}}</h2>
+    <h3>Score: {{ score }}/10</h3>
+    <label for="name">Name: </label>
+    <input type="text" name="name" [(ngModel)]="_name"/>
+    <button (click)="onClick()" [disabled]="!name.trim()">Submit</button>
+</div>

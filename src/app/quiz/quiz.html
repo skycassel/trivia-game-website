@@ -1,0 +1,15 @@
+<div class="container">
+    <div class="question-container">
+        <h1>Question {{ getQuestionNum() }}</h1>
+        <h2>{{ getCurrentQuestion()?.question }}</h2>
+    </div>
+    <div class="answers">
+        <p *ngFor="let answer of answers" 
+           (click)="selectAnswer(answer)"
+           [class.selected]="isAnswerSelected(answer)"
+           [class.correct]="isCorrectAnswer(answer)"
+           [class.incorrect]="isIncorrectAnswer(answer)">
+           {{ answer }}</p>
+    </div>
+    <button (click)="nextQuestion()" [disabled]="!selectedAnswer">{{hasNextQuestion() ? 'Next Question' : 'Finish Quiz'}}</button>
+</div>

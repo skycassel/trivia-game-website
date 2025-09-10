@@ -1,0 +1,69 @@
+/* load css reset to start over for all browsers */
+@import url(reset.css);
+
+
+/* You can add global styles to this file, and also import other style files */
+.container {
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    border: 1px solid #4f46e5;
+    text-align: center;
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 15px 15px 30px;
+} 
+
+.flex {
+    display: flex;
+}
+
+.align-items-center {
+    align-items: center;
+}
+
+label {
+    color: #4f46e5;
+    font-size: 1.1rem;
+    font-weight: 600;
+    display: block;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+h1 {
+    color: #4f46e5;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+button, .button {
+    background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 18px 30px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    margin-top: 35px;
+    transition: all 0.3s ease;
+    position: relative;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    &:hover, &:active, &:focus {
+        background: linear-gradient(135deg, #6963e1 0%, #9666ea 100%);
+    }
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+    transform: scale(1.05);
+}
+

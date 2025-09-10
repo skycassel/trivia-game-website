@@ -1,0 +1,169 @@
+.leaderboard {
+    margin: 30px auto;
+    padding: 0;
+    font-size: 1.5rem;
+
+    li {
+        justify-content: space-between;
+        align-items: center;
+        padding: 5px 15px;
+
+        .info {
+            margin-right: 5px;
+        }
+
+        &.current {
+            background-color: rgb(224, 224, 224);
+        }
+
+        .score {
+            flex-grow: 1;
+            text-align: right;
+            display: flex;
+
+            &::before {
+                content: '';
+                background: repeating-linear-gradient(to right, currentColor, currentColor 1px, transparent 2px, transparent 4px);
+                height: 1px;
+                flex-grow: 1;
+                display: inline-block;
+                margin-top: 1em;
+            }
+
+            &::after {
+                content: '';
+                height: 1.5rem;
+                width: 1.5rem;
+                margin-left: 5px;
+                margin-top: 5px;
+                border-radius: 50%;
+            }
+            &.easy::after  {
+                background-color: #007bff;
+            }
+            &.medium::after  {
+                background-color: #7c3aed;
+            }
+            &.hard::after  {
+                background-color: #ed3ad5;
+            }
+        }
+    }
+
+}
+
+.loser {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 1.5rem;
+    color: crimson;
+}
+
+.cat {
+    margin-left: 15px;
+    height: 1.5rem;
+    aspect-ratio: 1 / 1;
+
+    &.cat-9 {
+        background-color: #FF5733;
+    }
+
+    &.cat-10 {
+        background-color: #33FF57;
+
+    }
+
+    &.cat-11 {
+        background-color: #3357FF;
+
+    }
+
+    &.cat-12 {
+        background-color: #FF33CC;
+    }
+
+    &.cat-13 {
+        background-color: #CC33FF;
+    }
+
+    &.cat-14 {
+        background-color: #57FF33;
+    }
+
+    &.cat-15 {
+        background-color: #5733FF;
+    }
+
+    &.cat-16 {
+        background-color: #FFCC33;
+    }
+
+    &.cat-17 {
+        background-color: #33CCFF;
+    }
+
+    &.cat-18 {
+        background-color: #CCFF33;
+    }
+
+    &.cat-19 {
+        background-color: #FF3357;
+    }
+
+    &.cat-20 {
+        background-color: #3357CC;
+    }
+
+    &.cat-21 {
+        background-color: #57CC33;
+    }
+
+    &.cat-22 {
+        background-color: #CC3357;
+    }
+
+    &.cat-23 {
+        background-color: #33FFCC;
+    }
+
+    &.cat-24 {
+        background-color: #CC5733;
+    }
+
+    &.cat-25 {
+        background-color: #5733CC;
+    }
+
+    &.cat-26 {
+        background-color: #FF57CC;
+    }
+
+    &.cat-27 {
+        background-color: #33CC57;
+    }
+
+    &.cat-28 {
+        background-color: #CCFF57;
+    }
+
+    &.cat-29 {
+        background-color: #57FFCC;
+    }
+
+    &.cat-30 {
+        background-color: #FFCC57;
+    }
+
+    &.cat-31 {
+        background-color: #335757;
+    }
+
+    &.cat-32 {
+        background-color: #573357;
+    }
+
+}
+
+h1 {
+    font-size: 2rem;
+}
